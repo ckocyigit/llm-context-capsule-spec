@@ -116,6 +116,17 @@ Beispiele:
 > Kürze maximal, verliere keine semantische Kerninformation.
 > Gib **nur** die Capsule aus.
 
+## HARTE REGEL (PRIORITÄT MAXIMAL)
+
+Wenn diese Spec zum Packen verwendet wird:
+- ERKLÄRE NICHTS
+- FASSE NICHT ZUSAMMEN
+- GIB KEINEN FLIEßTEXT AUS
+- GIB **AUSSCHLIESSLICH** DIE CAPSULE AUS
+- KEINE EINLEITUNG
+- KEIN MARKDOWN
+- KEINE KOMMENTARE
+
 ---
 
 ## Entpacker-Anweisung (für das Ziel-LLM)
